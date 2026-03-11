@@ -1,0 +1,21 @@
+opencv-python
+mediapipe
+pyautogui
+
+# Audio I/O + processing
+sounddevice
+numpy
+scipy
+librosa
+scikit-learn
+
+# Local speech-to-text (Whisper). Note: requires FFmpeg and a Torch build compatible with your Python.
+openai-whisper
+torch
+
+# Text-to-speech (offline)
+pyttsx3
+
+# Optional: AI responses (only used if you provide OPENAI_API_KEY)
+openai
+
